@@ -1,6 +1,4 @@
-# Project Structure
-
-This document explains the source code organization of the `minishell` project.
+This page showcases the source code organization of the `MiniShell` project.
 
 > ## Root Directory
 
