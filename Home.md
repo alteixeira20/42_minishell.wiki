@@ -4,11 +4,11 @@ This space documents our structure, architecture, development strategies, and co
 ## 🌐 Index
 
 - [Project Structure](Project-Structure)
-- [Architecture Overview](Architecture_Overview.md)
+- [Architecture Overview](Architecture-Overview)
 - [Modules Breakdown](Modules-Breakdown)
-- [Makefile Explained](Makefile_Explained.md)
-- [Testing & Debugging](Testing_Debugging.md)
-- [Norm Compliance](Norm_Compliance.md)
+- [Makefile Explained](Makefile-Explained)
+- [Testing & Debugging](Testing-Debugging)
+- [Norm Compliance](Norm-Compliance)
 
 ---
 
