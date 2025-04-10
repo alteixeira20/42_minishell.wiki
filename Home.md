@@ -8,7 +8,6 @@ This space documents our structure, architecture, development strategies, and co
 - [Modules Breakdown](Modules-Breakdown)
 - [Makefile Explained](Makefile-Explained)
 - [Testing & Debugging](Testing-Debugging)
-- [Norm Compliance](Norm-Compliance)
 
 ---
 
