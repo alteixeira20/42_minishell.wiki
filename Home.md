@@ -1,8 +1,5 @@
-# Home
-
-Welcome to the **Minishell** project wiki! This space documents our structure, architecture, development strategies, and compliance with the 42 subject.
-
----
+> ### Welcome to the **Minishell** project wiki!
+This space documents our structure, architecture, development strategies, and compliance with the 42 subject.
 
 ## 🌐 Index
 
