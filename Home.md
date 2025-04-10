@@ -8,7 +8,7 @@ Welcome to the **Minishell** project wiki! This space documents our structure, a
 
 - [Project Structure](Project_Structure.md)
 - [Architecture Overview](Architecture_Overview.md)
-- [Modules Breakdown](Modules_Breakdown.md)
+- [Modules Breakdown](Modules-Breakdown)
 - [Makefile Explained](Makefile_Explained.md)
 - [Testing & Debugging](Testing_Debugging.md)
 - [Norm Compliance](Norm_Compliance.md)
