@@ -1,4 +1,4 @@
-# Modules:
+# Modules
 <details>
 <summary><strong>init/init.c</strong> — Shell context and environment initialization</summary><br>
 
