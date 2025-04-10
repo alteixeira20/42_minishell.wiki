@@ -19,7 +19,7 @@
 <summary><strong>parser/</strong> — Input parsing and tokenization module</summary><br>
 
 <details>
-<summary><strong>  parser_input.c</strong> — Parses input line into token list</summary><br>
+<summary><strong>../parser.c</strong> — Parses input line into token list</summary><br>
 
 **Key Functions**:<br>
 - `parse_input()` — Main interface, converts input string to `t_token*` list<br>
@@ -33,7 +33,7 @@
 </details>
 
 <details>
-<summary><strong>parser_input_utils.c</strong> — Token splitting and quote-safe lexing</summary><br>
+<summary><strong>../parser_utils.c</strong> — Token splitting and quote-safe lexing</summary><br>
 
 **Key Functions**:<br>
 - `split_input()` — Tokenizes input string, handling quotes and spacing<br>
@@ -44,6 +44,22 @@
 - Quote parsing is handled correctly<br>
 - Used internally by `parser_input.c`<br>
 - Isolates token boundary logic from token construction<br>
+
+</details>
+
+</details>
+<details>
+<summary><strong>tokenizer/</strong> — Token creation and list utilities</summary><br>
+<details>
+<summary><strong>../token_utils.c</strong> — Token structure and list operations</summary><br>
+
+**Key Functions**:<br>
+- `token_new()` — Allocates and initializes a new token struct with value and type<br>
+- `token_add_back()` — Appends a token to the end of a linked list<br><br>
+
+**Notes**:<br>
+- Moved from `parser_tokens.c` to isolate token construction logic<br>
+- Supports the parser by handling token memory and list building<br>
 
 </details>
 
