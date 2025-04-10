@@ -1,4 +1,4 @@
-# Modules Breakdown
+# Modules:
 <details>
 <summary><strong>init/init.c</strong> — Shell context and environment initialization</summary><br>
 
@@ -14,3 +14,4 @@
 - Handles key vars: HOME, USER, PWD, OLDPWD
 - Depends on `extract_var()`, `set_var()`, `init_env()`
 - Keeps `main.c` clean by isolating shell setup
+</details>
