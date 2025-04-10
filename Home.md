@@ -1,9 +1,9 @@
-> ### Welcome to the **Minishell** project wiki!
+> # Welcome to the **MiniShell** project wiki!
 This space documents our structure, architecture, development strategies, and compliance with the 42 subject.
 
 ## 🌐 Index
 
-- [Project Structure](Project_Structure.md)
+- [Project Structure](Project-Structure)
 - [Architecture Overview](Architecture_Overview.md)
 - [Modules Breakdown](Modules-Breakdown)
 - [Makefile Explained](Makefile_Explained.md)
