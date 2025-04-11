@@ -14,7 +14,6 @@
 - Keeps `main.c` clean by isolating shell setup<br>
 
 </details>
-
 <details>
 <summary><strong>parser/</strong> — Input parsing and tokenization module</summary><br>
 
@@ -29,6 +28,7 @@
 **Notes**:<br>
 - Works with results from `split_input()`<br>
 - Returns NULL on parse failure or memory errors<br>
+- Now integrates with `parser_expansion.c` to support `$VAR` and `$?`<br>
 
 </details>
 
@@ -47,7 +47,27 @@
 
 </details>
 
+<details>
+<summary><strong>../parser_expansion.c</strong> — Variable expansion for tokens</summary><br>
+
+**Key Functions**:<br>
+- `expand_token_value()` — Expands `$VAR` and `$?` in token strings<br>
+- `expand_one()` — Resolves a single `$name` or `$?` occurrence<br>
+- `get_var_value()` — Retrieves environment value or exit code<br>
+- `handle_dollar()` — Helper for injecting expanded values into results<br>
+- `append_char()` — Appends one character safely to the result buffer<br><br>
+
+**Notes**:<br>
+- Skips expansion inside single quotes<br>
+- Expands variables inside double quotes or unquoted<br>
+- Hooked directly into the parser before token creation<br>
+- Handles undefined vars as empty strings<br>
+
 </details>
+
+</details>
+
+
 <details>
 <summary><strong>tokenizer/</strong> — Token creation and list utilities</summary><br>
 <details>
