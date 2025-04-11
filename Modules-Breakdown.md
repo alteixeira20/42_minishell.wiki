@@ -55,7 +55,6 @@
 - `expand_one()` — Resolves a single `$name` or `$?` occurrence<br>
 - `get_var_value()` — Retrieves environment value or exit code<br>
 - `handle_dollar()` — Helper for injecting expanded values into results<br>
-- `append_char()` — Appends one character safely to the result buffer<br><br>
 
 **Notes**:<br>
 - Skips expansion inside single quotes<br>
