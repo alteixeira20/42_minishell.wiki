@@ -1,5 +1,8 @@
-# **Main Module** — Entry Point and Main Loop
-This module serves as the starting point of the shell. It initializes the shell environment, enters the main event loop, and handles user input, parsing, and command execution.
+---
+<p align=center>
+This module serves as the starting point of the shell.
+<br>
+It initializes the shell environment, enters the main event loop, and handles user input, parsing, and command execution.</p>
 
 ---
 
