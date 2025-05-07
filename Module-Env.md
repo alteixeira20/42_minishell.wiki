@@ -2,7 +2,7 @@
 <p align=center>
 This module handles environment variable retrieval and initialization.  
 <br>
-It provides mechanisms to fetch and duplicate environment variables.
+It provides mechanisms to fetch, duplicate, set, and sort environment variables.
 </p>
 
 ---
@@ -129,3 +129,22 @@ It provides mechanisms to fetch and duplicate environment variables.
 </details>
 
 </details>
+
+---
+
+## **Interactions with Other Modules**
+- **Main** → Called by 'main()' during initialization to create the environment.
+- **Parser** → Uses 'extract_var()' for variable expansion during parsing.
+- **Execution** → Checks environment variables for execution paths and process control.
+- **Builtins** → 'env' and 'export' builtins depend on environment manipulation.
+- **Cleanup** → The duplicated environment arrays are properly freed.
+
+---
+
+## **Notes**
+- This module handles all environment variable operations, including:
+  - Initialization, addition, and retrieval.
+  - String formatting for variables and their values.
+  - Alphabetical sorting for structured output.
+- Memory is managed explicitly to avoid leaks.
+- When expanding the environment, the old array is safely freed to prevent memory waste.
