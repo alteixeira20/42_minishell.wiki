@@ -1,11 +1,10 @@
+---
 
-***
-# **Module Breakdown**
-In this page are the structured breakdown of each module, along with detailed descriptions of their components and interactions.
+<p align="center">In this page are the structured breakdown of each module, along with detailed descriptions of their components and interactions.</p>
 
 ---
 
-## **Modules**
+# **Modules**
 - [Main](Module-Main) — Entry point and main loop.
 - [Init](Module-Init) — Shell context and environment initialization.
 - [Env](Module-Env) — Environment variable management and utilities.
@@ -17,15 +16,3 @@ In this page are the structured breakdown of each module, along with detailed de
 - [Signals](Module-Signals) — Shell signal handling and processing.
 - [Cleanup](Module-Cleanup) — Memory cleanup and error handling.
 - [Errors](Module-Errors) — Error management and graceful exits.
-
----
-
-### **Structure Overview:**
-- Each module has its own dedicated documentation page.
-- Inside each page:
-  - **Key Functions** — All main functions are explained.
-  - **Notes** — Important behavior, special cases, and logic.
-  - **Interaction with Other Modules**
-***
-
-***
