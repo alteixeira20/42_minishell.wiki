@@ -1,5 +1,5 @@
 > # Welcome to the **MiniShell** project wiki!
-This space documents our structure, architecture, development strategies, and compliance with the 42 subject.
+This space documents our structure, architecture, development strategies, and compliance with the 42 subject (it's currently outdated after fixing data leaks, some functions may have a different name or disappear)
 
 ## 🌐 Index
 
